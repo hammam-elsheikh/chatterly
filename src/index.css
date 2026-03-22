@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 94%;
+    --foreground: 30 10% 15%;
+
+    --card: 40 30% 91%;
+    --card-foreground: 30 10% 15%;
+
+    --popover: 40 30% 91%;
+    --popover-foreground: 30 10% 15%;
+
+    --primary: 30 10% 15%;
+    --primary-foreground: 40 33% 94%;
+
+    --secondary: 35 20% 86%;
+    --secondary-foreground: 30 10% 20%;
+
+    --muted: 35 15% 88%;
+    --muted-foreground: 30 5% 45%;
+
+    --accent: 35 25% 82%;
+    --accent-foreground: 30 10% 15%;
+
+    --destructive: 0 60% 50%;
+    --destructive-foreground: 40 33% 94%;
+
+    --border: 35 15% 80%;
+    --input: 35 15% 80%;
+    --ring: 30 10% 15%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 40 25% 90%;
+    --sidebar-foreground: 30 10% 20%;
+    --sidebar-primary: 30 10% 15%;
+    --sidebar-primary-foreground: 40 33% 94%;
+    --sidebar-accent: 35 20% 85%;
+    --sidebar-accent-foreground: 30 10% 15%;
+    --sidebar-border: 35 15% 78%;
+    --sidebar-ring: 30 10% 15%;
+
+    --terminal-green: 120 40% 40%;
+    --terminal-cursor: 30 10% 15%;
+  }
+
+  .dark {
+    --background: 20 15% 12%;
+    --foreground: 40 30% 88%;
+
+    --card: 20 12% 16%;
+    --card-foreground: 40 30% 88%;
+
+    --popover: 20 12% 16%;
+    --popover-foreground: 40 30% 88%;
+
+    --primary: 40 30% 88%;
+    --primary-foreground: 20 15% 12%;
+
+    --secondary: 20 10% 20%;
+    --secondary-foreground: 40 25% 82%;
+
+    --muted: 20 10% 20%;
+    --muted-foreground: 35 10% 55%;
+
+    --accent: 20 12% 22%;
+    --accent-foreground: 40 30% 88%;
+
+    --destructive: 0 60% 45%;
+    --destructive-foreground: 40 30% 88%;
+
+    --border: 20 10% 22%;
+    --input: 20 10% 22%;
+    --ring: 40 30% 88%;
+
+    --sidebar-background: 20 12% 10%;
+    --sidebar-foreground: 40 25% 80%;
+    --sidebar-primary: 40 30% 88%;
+    --sidebar-primary-foreground: 20 15% 12%;
+    --sidebar-accent: 20 10% 18%;
+    --sidebar-accent-foreground: 40 25% 80%;
+    --sidebar-border: 20 10% 18%;
+    --sidebar-ring: 40 30% 88%;
+
+    --terminal-green: 120 40% 55%;
+    --terminal-cursor: 40 30% 88%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-mono antialiased;
+  }
+}
+
+@layer utilities {
+  .terminal-cursor {
+    animation: blink 1s step-end infinite;
+  }
+
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+  }
+}
